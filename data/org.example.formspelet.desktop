@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Shape & Color Game
+Name[sv]=uformspelet
+Comment=Learn shapes and colors through sorting games
+Exec=formspelet
+Icon=org.example.formspelet
+Terminal=false
+Type=Application
+Categories=Education;Game;
+StartupNotify=true
