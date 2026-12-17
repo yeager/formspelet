@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="64" cy="64" r="58" fill="#4CAF50" stroke="#2E7D32" stroke-width="4"/>
-  <text x="64" y="74" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">APP</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Discover shapes and colours</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#8171dc"/><stop offset="1" stop-color="#5143a2"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#5143a2"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <circle cx="43" cy="42" r="18" fill="#ffca58"/><rect x="69" y="26" width="31" height="31" rx="5" fill="#70e0c3"/><path d="m41 68 23 37H18Z" fill="#ff8e9a"/><path d="m86 68 21 21-21 21-21-21Z" fill="#d9d5ff"/>
 </svg>
